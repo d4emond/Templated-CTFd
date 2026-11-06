@@ -27,11 +27,6 @@ Thumbs.db
 # Stray root lockfile (the only Node project is theme/void, which has its own lockfile)
 /package-lock.json
 
-# Claude Code / AI coding tool local files
-.claude/
-CLAUDE.md
-CLAUDE.local.md
-.claudeignore
 .cursor/
 .aider*
 
@@ -55,4 +50,3 @@ env/
 # OS metadata
 ehthumbs.db
 Desktop.ini
-
