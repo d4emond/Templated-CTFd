@@ -27,9 +27,6 @@ Thumbs.db
 # Stray root lockfile (the only Node project is theme/void, which has its own lockfile)
 /package-lock.json
 
-.cursor/
-.aider*
-
 # Python caches and tooling
 .pytest_cache/
 .mypy_cache/
